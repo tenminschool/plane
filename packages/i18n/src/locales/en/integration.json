@@ -327,5 +327,59 @@
     "finished": "Finished",
     "error": "Error",
     "cancelled": "Cancelled"
+  },
+  "github_development": {
+    "label": "Development",
+    "branch_count": "{count, plural, one{# branch} other{# branches}}",
+    "commit_count": "{count, plural, one{# commit} other{# commits}}",
+    "pull_request_count": "{count, plural, one{# pull request} other{# pull requests}}",
+    "branches": "Branches",
+    "commits": "Commits",
+    "pull_requests": "Pull requests",
+    "create_branch": {
+      "label": "Create branch",
+      "branch_name": "Branch name",
+      "git_command": "Git command",
+      "hint": "Push this branch to a connected repository and it will show up here automatically."
+    },
+    "status": {
+      "open": "Open",
+      "draft": "Draft",
+      "merged": "Merged",
+      "closed": "Closed"
+    },
+    "settings": {
+      "nav_label": "GitHub",
+      "title": "GitHub repositories",
+      "description": "Link branches, commits and pull requests to work items. Connect a repository, then add the webhook below in the repository's Settings → Webhooks on GitHub.",
+      "repository_placeholder": "owner/repository or GitHub URL",
+      "connect": "Connect repository",
+      "empty": "No repositories connected yet.",
+      "payload_url": "Payload URL",
+      "secret": "Secret",
+      "setup_hint": "Content type: application/json. Events: Branch or tag creation, Branch or tag deletion, Pushes, Pull requests.",
+      "copy": "Copy",
+      "copied": "Copied to clipboard.",
+      "show": "Show",
+      "hide": "Hide",
+      "regenerate_secret": "Regenerate secret",
+      "regenerate_secret_confirm": "Regenerating the secret stops deliveries until you update it on GitHub. Continue?",
+      "disconnect": "Disconnect",
+      "disconnect_confirm": "Disconnect {repository}? Its branches, commits and pull requests will be removed from all work items.",
+      "active": "Receiving events",
+      "last_delivery": "Last delivery {time}",
+      "no_delivery": "No deliveries yet",
+      "linked_count": "{count, plural, one{# link} other{# links}}",
+      "connect_success": "{repository} connected. Add the webhook on GitHub to start receiving events.",
+      "error": "Something went wrong. Please try again."
+    },
+    "automation": {
+      "title": "GitHub pull requests",
+      "description": "Move work items automatically when a linked pull request is opened or merged.",
+      "pr_opened": "When a pull request is opened",
+      "pr_merged": "When a pull request is merged",
+      "no_change": "Don't change state",
+      "note": "Work items that are already completed or cancelled are not moved back. Draft pull requests are ignored until they are ready for review."
+    }
   }
 }

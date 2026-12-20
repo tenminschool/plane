@@ -238,3 +238,12 @@ from .notification.base import MarkAllReadNotificationViewSet
 from .user.base import AccountEndpoint, ProfileEndpoint, UserSessionEndpoint
 
 from .timezone.base import TimezoneEndpoint
+
+from .github_development.base import (
+    GithubRepositoryConnectionEndpoint,
+    GithubRepositoryConnectionDetailEndpoint,
+    GithubRepositoryConnectionSecretEndpoint,
+    GithubWebhookReceiverEndpoint,
+    IssueDevelopmentLinkEndpoint,
+    ProjectGithubAutomationEndpoint,
+)

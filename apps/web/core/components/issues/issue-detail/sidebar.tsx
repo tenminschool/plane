@@ -43,6 +43,7 @@ import { DateAlert } from "@/plane-web/components/issues/issue-details/sidebar/d
 import { TransferHopInfo } from "@/plane-web/components/issues/issue-details/sidebar/transfer-hop-info";
 import { IssueWorklogProperty } from "@/plane-web/components/issues/worklog/property";
 import { SidebarPropertyListItem } from "@/components/common/layout/sidebar/property-list-item";
+import { IssueDevelopmentProperty } from "./development/root";
 import { IssueCycleSelect } from "./cycle-select";
 import { IssueLabel } from "./label";
 import { IssueModuleSelect } from "./module-select";
@@ -265,6 +266,8 @@ export const IssueDetailsSidebar = observer(function IssueDetailsSidebar(props: 
               issueId={issueId}
               disabled={!isEditable}
             />
+
+            <IssueDevelopmentProperty workspaceSlug={workspaceSlug} projectId={projectId} issueId={issueId} />
 
             <WorkItemAdditionalSidebarProperties
               workItemId={issue.id}
